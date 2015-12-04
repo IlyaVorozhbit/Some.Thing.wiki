@@ -1,1 +1,1 @@
-Welcome to the some.thing wiki!
+Добро пожаловать на страницы документации по Some.Thing!
